@@ -1,0 +1,8 @@
+services:
+  digital-bank-api:
+    build: .
+    container_name: digital-bank-api
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_PROFILES_ACTIVE: default
