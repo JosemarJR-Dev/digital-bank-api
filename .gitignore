@@ -1,0 +1,15 @@
+target/
+*.class
+*.log
+
+.idea/
+.vscode/
+*.iml
+
+.env
+.DS_Store
+
+.mvn/wrapper/maven-wrapper.jar
+
+hs_err_pid*
+replay_pid*
