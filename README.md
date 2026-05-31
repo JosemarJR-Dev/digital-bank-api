@@ -18,11 +18,29 @@ O projeto simula operações centrais de um banco digital:
 - Spring Boot
 - Spring Web
 - Spring Data JPA
+- Spring Security
 - H2 Database (in-memory)
 - Maven
 - JUnit 5
 - Mockito
 - Swagger/OpenAPI (springdoc)
+
+## Segurança
+
+O projeto possui uma configuração base com Spring Security para centralizar as regras de segurança da aplicação.
+
+Nesta versão do teste técnico, os endpoints da API estão liberados para facilitar a avaliação via Swagger, execução local e testes automatizados.
+
+Também foram liberados explicitamente:
+
+- Swagger/OpenAPI
+- H2 Console
+- Endpoints `/api/**`
+- Health check
+
+O H2 Console foi mantido acessível apenas para ambiente de desenvolvimento.
+
+Em uma evolução para ambiente produtivo, a próxima etapa seria proteger os endpoints com autenticação JWT, controle de perfis, políticas de autorização e segregação de permissões por usuário/conta.
 
 ## 3. Como Rodar o Projeto
 
