@@ -1,5 +1,7 @@
 # Digital Bank API
 
+[![CI - Build e Testes](https://github.com/JosemarJR-Dev/digital-bank-api/actions/workflows/ci.yml/badge.svg)](https://github.com/JosemarJR-Dev/digital-bank-api/actions/workflows/ci.yml)
+
 API REST para um banco digital simplificado com gestão de contas, transferências financeiras, movimentações e notificações pós-transferência.
 
 ## 1. Descrição
